@@ -193,6 +193,14 @@
       .ft-name{font-size:18px;}
       .call-bar{display:none;}
     }
+    /* 料金表・約款（PDF） */
+    .docs{display:grid;grid-template-columns:1fr;gap:12px;}
+    .docs a{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line3);border-radius:5px;background:var(--paper);padding:16px 18px;}
+    .docs .n{font-size:16px;font-weight:700;color:var(--green2);line-height:1.5;}
+    .docs .s{display:block;font-size:13px;font-weight:400;color:var(--mute);}
+    .docs .g{flex:0 0 auto;font-size:13px;font-weight:700;color:var(--red);}
+    .docs-note{font-size:14px;line-height:1.9;color:var(--mute);}
+    @media (min-width:760px){.docs{grid-template-columns:1fr 1fr;}}
   </style>
 </head>
 <body>
@@ -255,7 +263,7 @@
       </div>
       <div class="uc-card">
         <div class="t">もしもの時に——修理・事故のあいだ</div>
-        <div class="d">突然の故障や事故で、お車をお預かりしている間のつなぎに。無料代車では物足りないときの1台としてもどうぞ。保険会社対応のご相談も承ります。</div>
+        <div class="d">突然の故障や事故で、お車をお預かりしている間のつなぎに。車検のときの代車としてもお使いいただけます。保険会社対応のご相談も承ります。</div>
         <div class="uc-tel">お電話でご相談ください</div>
       </div>
     </div>
@@ -278,11 +286,19 @@
       <div class="cls"><span class="nm">軽自動車</span><br><span class="sub">N-BOX／N-WGN</span></div>
       <div class="yen">5,500円</div>
       <div class="men">1,100円</div>
-      <div class="cls"><span class="nm">コンパクト・ミニバン</span><br><span class="sub">ヤリス 4WD／フリード／フリードスパイク</span></div>
+      <div class="cls"><span class="nm">コンパクト・ミニバン</span><br><span class="sub">ヤリス 4WD／フリードスパイク</span></div>
       <div class="yen">7,700円</div>
+      <div class="men">1,100円</div>
+      <div class="cls"><span class="nm">ハイブリッド</span><br><span class="sub">フリード e:HEV（6人乗り）</span></div>
+      <div class="yen">8,800円</div>
       <div class="men">1,100円</div>
     </div>
     <div class="price-notes">※ 軽トラック（アクティトラック）はマニュアル車です。<b>AT限定免許では運転できません</b>。<br>※ 免責補償は<b>ご希望の方のみ</b>の任意加入です。万一の事故のときに、お客さまにご負担いただく金額を抑える補償です（料金は車種を問わず一律）。<br>※ ダブル免責補償（自己負担をさらに軽減）は1,650円/日。<br>※ <b>冬期は冬タイヤを追加料金なしで装着</b>してお渡しします。<br>※ 1週間を超える長期のご利用は、内容を伺ったうえでお見積りします。お電話でご相談ください。<br>※ 車種やご利用状況により金額が変わる場合があります。まずはお電話でお尋ねください。</div>
+    <div class="docs">
+      <a href="./ryokin.pdf" target="_blank" rel="noopener"><span class="n">レンタカー料金表<span class="s">2027年1月5日から・PDF 1ページ</span></span><span class="g">開く</span></a>
+      <a href="./yakkan.pdf" target="_blank" rel="noopener"><span class="n">貸渡約款<span class="s">2027年1月5日改定・PDF 5ページ</span></span><span class="g">開く</span></a>
+    </div>
+    <div class="docs-note">車検のときの代車の料金と、事故のときのお客さまのご負担は、料金表に載せています。当店は、運転者の紹介やあっせんはしていません。</div>
   </section>
 
   <!-- ラインナップ -->
